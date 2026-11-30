@@ -1,7 +1,7 @@
+
 name: Build ALFA PETUALANG APK
 
-on:
-  workflow_dispatch:
+on: [workflow_dispatch, push]
 
 jobs:
   build:
@@ -27,12 +27,14 @@ jobs:
           npm install
           npm install @capacitor/core@^7 @capacitor/cli@^7 @capacitor/android@^7
 
-      - name: Build web game
+      - name: Build game
         run: npm run build
 
       - name: Setup Android
         run: |
-          npx cap add android
+          if [ ! -d android ]; then
+            npx cap add android
+          fi
           npx cap sync android
 
       - name: Build APK
