@@ -1,0 +1,6 @@
+{
+  "name": "ALFA PETUALANG: THE LOST KINGDOM",
+  "description": "HTML5 2D Action RPG petualangan epik Alfa menyelamatkan dunia Aetheria dengan 15 chapter cerita, 20 karakter playable, 30 dungeon, sistem gacha, crafting, dan dubbing interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,23 @@
+ALFA PETUALANG - PAKET SIAP BUILD APK
+
+PENTING: GitHub tidak mengekstrak ZIP secara otomatis ketika ZIP diunggah melalui tombol Upload files.
+
+CARA MEMASUKKAN PROYEK:
+1. Ekstrak ZIP ini di HP menggunakan pengelola file.
+2. Buka repository GitHub yang akan dipakai.
+3. Pilih Add file > Upload files.
+4. Pilih SEMUA ISI folder hasil ekstrak, termasuk folder tersembunyi .github.
+5. Pastikan package.json dan index.html berada langsung di root repository.
+6. Tekan Commit changes.
+7. Buka tab Actions > Build ALFA PETUALANG APK > Run workflow.
+8. Setelah selesai, buka hasil run dan unduh artifact ALFA-PETUALANG-APK.
+9. Ekstrak artifact dan instal app-debug.apk di Android.
+
+Workflow build berada di:
+.github/workflows/android.yml
+
+Nama aplikasi: ALFA PETUALANG
+Application ID: com.alfapetualang.lostkingdom
+Orientasi: landscape
+
+Jika folder .github tidak terlihat saat memilih file di Android, aktifkan opsi tampilkan file tersembunyi pada aplikasi pengelola file.
